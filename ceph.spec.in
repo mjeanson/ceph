@@ -465,15 +465,15 @@ BuildRequires:	xmlsec1-devel
 BuildRequires:	xmlsec1-openssl-devel
 %endif
 %endif
-# lttng and babeltrace for rbd-replay-prep
+# lttng and babeltrace2 for rbd-replay-prep
 %if %{with lttng}
 %if 0%{?fedora} || 0%{?rhel} || 0%{?openEuler}
 BuildRequires:	lttng-ust-devel
-BuildRequires:	libbabeltrace-devel
+BuildRequires:	libbabeltrace2-devel
 %endif
 %if 0%{?suse_version}
 BuildRequires:	lttng-ust-devel
-BuildRequires:  babeltrace-devel
+BuildRequires:  babeltrace2-devel
 %endif
 %endif
 %if 0%{?suse_version}

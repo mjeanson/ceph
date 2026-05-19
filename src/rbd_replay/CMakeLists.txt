@@ -25,7 +25,7 @@ set(librbd_replay_ios_srcs
 add_library(rbd_replay_ios STATIC ${librbd_replay_ios_srcs})
 target_link_libraries(rbd_replay_ios librbd librados global)
 
-if(HAVE_BABELTRACE)
+if(HAVE_BABELTRACE2)
   add_executable(rbd-replay-prep
     rbd-replay-prep.cc)
   target_link_libraries(rbd-replay-prep
@@ -40,5 +40,5 @@ if(HAVE_BABELTRACE)
     Boost::date_time
     )
   install(TARGETS rbd-replay-prep DESTINATION bin)
-endif(HAVE_BABELTRACE)
+endif(HAVE_BABELTRACE2)
 

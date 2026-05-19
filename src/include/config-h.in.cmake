@@ -181,15 +181,6 @@
 /* Define if you want to use Babeltrace */
 #cmakedefine WITH_BABELTRACE
 
-/* Define to 1 if you have the <babeltrace/babeltrace.h> header file. */
-#cmakedefine HAVE_BABELTRACE_BABELTRACE_H 1
-
-/* Define to 1 if you have the <babeltrace/ctf/events.h> header file. */
-#cmakedefine HAVE_BABELTRACE_CTF_EVENTS_H 1
-
-/* Define to 1 if you have the <babeltrace/ctf/iterator.h> header file. */
-#cmakedefine HAVE_BABELTRACE_CTF_ITERATOR_H 1
-
 /* Define to 1 if you have the <arpa/nameser_compat.h> header file. */
 #cmakedefine HAVE_ARPA_NAMESER_COMPAT_H 1
 

@@ -675,14 +675,11 @@ endif(${WITH_LTTNG})
 
 option(WITH_OSD_INSTRUMENT_FUNCTIONS OFF)
 
-#option for Babeltrace
-option(WITH_BABELTRACE "Babeltrace libraries are enabled" ON)
+#option for Babeltrace2
+option(WITH_BABELTRACE "Babeltrace 2 libraries are enabled" ON)
 if(WITH_BABELTRACE)
-  set(HAVE_BABELTRACE ON)
-  find_package(babeltrace REQUIRED)
-  set(HAVE_BABELTRACE_BABELTRACE_H ${BABELTRACE_FOUND})
-  set(HAVE_BABELTRACE_CTF_EVENTS_H ${BABELTRACE_FOUND})
-  set(HAVE_BABELTRACE_CTF_ITERATOR_H ${BABELTRACE_FOUND})
+  set(HAVE_BABELTRACE2 ON)
+  find_package(babeltrace2 REQUIRED)
 endif(WITH_BABELTRACE)
 
 option(DEBUG_GATHER "C_Gather debugging is enabled" ON)

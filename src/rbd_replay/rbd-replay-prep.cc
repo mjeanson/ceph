@@ -19,9 +19,7 @@
 #include "include/compat.h"
 #include "common/errno.h"
 #include "rbd_replay/ActionTypes.h"
-#include <babeltrace/babeltrace.h>
-#include <babeltrace/ctf/events.h>
-#include <babeltrace/ctf/iterator.h>
+#include <babeltrace2/babeltrace.h>
 #include <sys/types.h>
 #include <fcntl.h>
 #include <cstdlib>
